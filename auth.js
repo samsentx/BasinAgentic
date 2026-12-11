@@ -49,7 +49,7 @@ async function requirePlan(service){
  const user=await getUser();if(!user){loginRedirect();return false;}
  const status=await getMembership();
  if(!status.active){location.assign('portal.html#plans');return false;}
- if(service==='swd'&&!['basin-intelligence','enterprise'].includes(status.plan)){
+ if(service==='swd'&&!['production-pro','basin-intelligence','enterprise'].includes(status.plan)){
    location.assign('portal.html?upgrade=basin-intelligence#plans');return false;
  }
  return true;
