@@ -632,6 +632,36 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
   .agent-ribbon-label{grid-column:auto}
 }
 
+
+/* Free sample reports */
+.sample-report-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:16px}
+.sample-report-button{flex:1 1 230px;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 15px;min-height:47px;background:#FFC857;color:#092344;border-radius:12px;font-size:14px;font-weight:800;line-height:1.3;text-align:center;box-shadow:0 5px 16px #c1842929}
+.sample-report-button:hover{background:#FFB627;color:#092344}
+.sample-report-button i{font-size:24px;font-weight:900;line-height:1;flex-shrink:0}
+.sample-report-button:focus-visible{outline:3px solid #ff8c40;outline-offset:3px}
+@media(max-width:720px){.sample-report-buttons{gap:8px}.sample-report-button{flex-basis:100%;width:100%}}
+
+
+/* Public data sources */
+.data-sources-section{background:#f5f9ff;padding:clamp(25px,3vw,45px) var(--pad);border-top:1px solid #dce6f4;border-bottom:1px solid #dce6f4}
+.data-sources-shell{max-width:1580px;margin:0 auto}
+.data-sources-shell h2{font-size:clamp(24px,2.2vw,36px);line-height:1.2;letter-spacing:-.025em;color:var(--navy);text-align:center;margin:0 0 18px}
+.data-records-count{font-size:18px;line-height:1.4;color:#c34300;text-align:center;font-weight:800;margin:-11px 0 16px}
+.data-sources-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.data-source{display:flex;flex-direction:column;gap:5px;min-width:0;align-items:flex-start;text-align:left;padding:12px 14px;border:1px solid #d5e1f1;background:white;border-radius:12px;line-height:1.4;box-shadow:0 6px 15px #09234408;grid-column:span 2}
+.data-source:hover{border-color:#174ea6;background:#fcfdff}
+.data-source strong{font-size:clamp(15px,1.05vw,18px);color:#174ea6}
+.data-source span{font-size:14px;color:#445b79}
+.data-source .source-count{display:block;color:#174ea6;font-weight:400;font-size:17px;line-height:1.5;margin-top:1px}
+.data-source--rrc{grid-column:span 3}
+.data-source--atlas{grid-column:span 3}
+.data-source--texnet{align-items:center;justify-content:center;text-align:center}
+.data-source--rrc .source-count,.data-source--atlas .source-count{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:flex-start}
+.data-source .source-count .source-metric{font-size:inherit;color:inherit;font-weight:inherit}
+.data-source .source-count .source-metric:not(:last-child)::after{content:" ·";color:#9aacc3;margin-left:5px}
+@media(max-width:620px){.data-sources-grid{grid-template-columns:1fr 1fr}.data-source{grid-column:span 1}.data-source--rrc,.data-source--atlas,.data-source--beg{grid-column:1/-1}}
+@media(max-width:400px){.data-sources-grid{grid-template-columns:1fr}.data-source{grid-column:1/-1}}
+
 </style>
 </head>
 <body>
@@ -655,6 +685,10 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
     <div class="domain-pills">
       <a href="#production-intelligence"><i class="fa-solid fa-chart-line"></i><span>AGENTIC PRODUCTION INTELLIGENCE</span></a>
       <a href="#swd-injection-intelligence"><i class="fa-solid fa-droplet"></i><span>AGENTIC SWD &amp; INDUCED SEISMICITY INTELLIGENCE</span></a>
+    </div>
+    <div class="sample-report-buttons" aria-label="Free sample reports">
+      <a class="sample-report-button" href="production_sample.zip" download="production_sample.zip"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Download Production Sample Report</a>
+      <a class="sample-report-button" href="swd_seismicity_sample.zip" download="swd_seismicity_sample.zip"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Download SWD &amp; Seismicity Sample Report</a>
     </div>
   </div>
   <div class="hero-video-frame">
@@ -689,6 +723,30 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
         <li><span class="agent-ribbon-index">10</span>RRC Regulatory Compliance Agent</li>
       </ol>
     </section>
+  </div>
+</section>
+<section class="data-sources-section" id="data-sources" aria-labelledby="data-sources-title">
+  <div class="data-sources-shell">
+    <h2 id="data-sources-title">Data Sources</h2>
+    <p class="data-records-count">30+ Million Records Across Archived Datasets</p>
+    <div class="data-sources-grid">
+      <a class="data-source data-source--rrc" href="https://www.rrc.texas.gov/resource-center/research/data-sets-available-for-download/" target="_blank" rel="noopener noreferrer">
+        <strong>Texas Railroad Commission (RRC)</strong>
+        <span class="source-count"><span class="source-metric">14M production records</span><span class="source-metric">13.73M H-10 injection records</span><span class="source-metric">480,151 formation records</span><span class="source-metric">2.52M well and regulatory records</span><span class="source-metric">479,096 pipeline miles (public coverage)</span></span>
+      </a>
+      <a class="data-source data-source--atlas" href="https://atlas.eia.gov/" target="_blank" rel="noopener noreferrer">
+        <strong>U.S. Energy Atlas (DOE/EIA)</strong><span class="source-count"><span class="source-metric">35 petroleum refineries</span><span class="source-metric">39 underground natural gas storage fields (public coverage)</span></span>
+      </a>
+      <a class="data-source data-source--usgs" href="https://earthquake.usgs.gov/earthquakes/search/" target="_blank" rel="noopener noreferrer">
+        <strong>USGS</strong><span class="source-count">32,082 earthquake records</span>
+      </a>
+      <a class="data-source data-source--texnet" href="https://catalog.texnet.beg.utexas.edu/" target="_blank" rel="noopener noreferrer">
+        <strong>TexNet</strong><span class="source-count">45,731 seismicity records</span>
+      </a>
+      <a class="data-source data-source--beg" href="https://cisr.beg.utexas.edu/fault-maps" target="_blank" rel="noopener noreferrer">
+        <strong>Bureau of Economic Geology (BEG)</strong><span class="source-count">1,958 mapped fault features</span>
+      </a>
+    </div>
   </div>
 </section>
 <section class="intel-section" id="production-intelligence"><div class="intel-shell">
@@ -798,7 +856,7 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
       <ul class="pricing-features"><li><i class="fa-solid fa-check"></i> Multiple users and organizations</li><li><i class="fa-solid fa-check"></i> Portfolio-scale analyses</li><li><i class="fa-solid fa-check"></i> API integrations</li><li><i class="fa-solid fa-check"></i> Onboarding and support</li></ul>
     </article>
   </div>
-  <p class="pricing-notice"><i class="fa-solid fa-shield-halved"></i> Prices in USD, excluding applicable taxes. Unlimited normal individual use is subject to fair-use and security controls. No customer report archive or report history is provided. Checkout is provided by Clerk Billing with Stripe payment processing. Plans must be configured in Clerk; see setup guide.</p>
+  <p class="pricing-notice"><i class="fa-solid fa-shield-halved"></i> Prices in USD, excluding applicable taxes. Unlimited normal individual use is subject to fair-use and security controls. No customer report archive or report history is provided. Checkout is provided by Clerk Billing with Stripe payment processing.</p>
 </div></section>
 <footer class="footer">
   <div>© 2026 BasinAgentic — Autonomous Basin Intelligence Platform.</div>
