@@ -643,24 +643,17 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
 
 
 /* Public data sources */
-.data-sources-section{background:#f5f9ff;padding:clamp(25px,3vw,45px) var(--pad);border-top:1px solid #dce6f4;border-bottom:1px solid #dce6f4}
+.data-sources-section{background:#f5f9ff;padding:clamp(18px,2vw,30px) var(--pad);border-top:1px solid #dce6f4;border-bottom:1px solid #dce6f4}
 .data-sources-shell{max-width:1580px;margin:0 auto}
-.data-sources-shell h2{font-size:clamp(24px,2.2vw,36px);line-height:1.2;letter-spacing:-.025em;color:var(--navy);text-align:center;margin:0 0 18px}
-.data-records-count{font-size:18px;line-height:1.4;color:#c34300;text-align:center;font-weight:800;margin:-11px 0 16px}
-.data-sources-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
-.data-source{display:flex;flex-direction:column;gap:5px;min-width:0;align-items:flex-start;text-align:left;padding:12px 14px;border:1px solid #d5e1f1;background:white;border-radius:12px;line-height:1.4;box-shadow:0 6px 15px #09234408;grid-column:span 2}
-.data-source:hover{border-color:#174ea6;background:#fcfdff}
-.data-source strong{font-size:clamp(15px,1.05vw,18px);color:#174ea6}
-.data-source span{font-size:14px;color:#445b79}
-.data-source .source-count{display:block;color:#174ea6;font-weight:400;font-size:17px;line-height:1.5;margin-top:1px}
-.data-source--rrc{grid-column:span 3}
-.data-source--atlas{grid-column:span 3}
-.data-source--texnet{align-items:center;justify-content:center;text-align:center}
-.data-source--rrc .source-count,.data-source--atlas .source-count{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:flex-start}
-.data-source .source-count .source-metric{font-size:inherit;color:inherit;font-weight:inherit}
-.data-source .source-count .source-metric:not(:last-child)::after{content:" ·";color:#9aacc3;margin-left:5px}
-@media(max-width:620px){.data-sources-grid{grid-template-columns:1fr 1fr}.data-source{grid-column:span 1}.data-source--rrc,.data-source--atlas,.data-source--beg{grid-column:1/-1}}
-@media(max-width:400px){.data-sources-grid{grid-template-columns:1fr}.data-source{grid-column:1/-1}}
+.data-sources-shell h2{font-size:clamp(24px,2.2vw,36px);line-height:1.2;letter-spacing:-.025em;color:#c34300;text-align:center;margin:0 0 12px;animation:data-sources-blink 2s ease-in-out infinite}
+@keyframes data-sources-blink{0%,100%{opacity:1}50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.data-sources-shell h2{animation:none}}
+.data-sources-row{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:8px clamp(16px,2.5vw,38px);font-size:clamp(14px,1.12vw,17px);line-height:1.55;color:#445b79;text-align:center}
+.data-sources-row span{max-width:100%;white-space:normal}
+.data-sources-row a{color:#174ea6;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.data-sources-row a:hover{color:#c34300}
+.data-sources-row a:focus-visible{outline:2px solid #c34300;outline-offset:3px}
+@media(max-width:360px){.data-sources-row span{white-space:normal}}
 
 </style>
 </head>
@@ -683,8 +676,8 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
     <h1 class="platform-headline"><span class="heading-gradient">Autonomous Basin</span> <span class="heading-dark">Intelligence Platform</span></h1>
     <p class="hero-subtitle">Transforming basin-scale data into predictive insights, risk-aware decisions, and autonomous operational intelligence.</p>
     <div class="domain-pills">
-      <a href="#production-intelligence"><i class="fa-solid fa-chart-line"></i><span>AGENTIC PRODUCTION INTELLIGENCE</span></a>
-      <a href="#swd-injection-intelligence"><i class="fa-solid fa-droplet"></i><span>AGENTIC SWD &amp; INDUCED SEISMICITY INTELLIGENCE</span></a>
+      <a href="#production-intelligence"><i class="fa-solid fa-chart-line"></i><span>AUTONOMOUS MULTI-AGENT PRODUCTION INTELLIGENCE</span></a>
+      <a href="#swd-injection-intelligence"><i class="fa-solid fa-droplet"></i><span>AUTONOMOUS MULTI-AGENT SWD &amp; INDUCED SEISMICITY INTELLIGENCE</span></a>
     </div>
     <div class="sample-report-buttons" aria-label="Free sample reports">
       <a class="sample-report-button" href="production_sample.zip" download="production_sample.zip"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Download Production Sample Report</a>
@@ -714,13 +707,13 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
       </ol>
     </section>
     <section class="agent-ribbon-panel swd" aria-labelledby="ribbon-swd-title">
-      <h2 id="ribbon-swd-title"><i class="fa-solid fa-droplet" aria-hidden="true"></i> SWD &amp; Seismicity Intelligence Agents <span>5 AGENTS</span></h2>
+      <h2 id="ribbon-swd-title"><i class="fa-solid fa-droplet" aria-hidden="true"></i> SWD &amp; Induced Seismicity Intelligence Agents <span>5 AGENTS</span></h2>
       <ol class="agent-ribbon-list" start="6">
         <li><span class="agent-ribbon-index">06</span>Seismicity and Fault Intelligence Agent</li>
         <li><span class="agent-ribbon-index">07</span>Injection Intelligence Agent</li>
         <li><span class="agent-ribbon-index">08</span>Geology and Subsurface Intelligence Agent</li>
         <li><span class="agent-ribbon-index">09</span>Geomechanics and Pressure Intelligence Agent</li>
-        <li><span class="agent-ribbon-index">10</span>RRC Regulatory Compliance Agent</li>
+        <li><span class="agent-ribbon-index">10</span>Induced Seismicity Risk Intelligence Agent</li>
       </ol>
     </section>
   </div>
@@ -728,29 +721,15 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
 <section class="data-sources-section" id="data-sources" aria-labelledby="data-sources-title">
   <div class="data-sources-shell">
     <h2 id="data-sources-title">Data Sources</h2>
-    <p class="data-records-count">30+ Million Records Across Archived Datasets</p>
-    <div class="data-sources-grid">
-      <a class="data-source data-source--rrc" href="https://www.rrc.texas.gov/resource-center/research/data-sets-available-for-download/" target="_blank" rel="noopener noreferrer">
-        <strong>Texas Railroad Commission (RRC)</strong>
-        <span class="source-count"><span class="source-metric">14M production records</span><span class="source-metric">13.73M H-10 injection records</span><span class="source-metric">480,151 formation records</span><span class="source-metric">2.52M well and regulatory records</span><span class="source-metric">479,096 pipeline miles (public coverage)</span></span>
-      </a>
-      <a class="data-source data-source--atlas" href="https://atlas.eia.gov/" target="_blank" rel="noopener noreferrer">
-        <strong>U.S. Energy Atlas (DOE/EIA)</strong><span class="source-count"><span class="source-metric">35 petroleum refineries</span><span class="source-metric">39 underground natural gas storage fields (public coverage)</span></span>
-      </a>
-      <a class="data-source data-source--usgs" href="https://earthquake.usgs.gov/earthquakes/search/" target="_blank" rel="noopener noreferrer">
-        <strong>USGS</strong><span class="source-count">32,082 earthquake records</span>
-      </a>
-      <a class="data-source data-source--texnet" href="https://catalog.texnet.beg.utexas.edu/" target="_blank" rel="noopener noreferrer">
-        <strong>TexNet</strong><span class="source-count">45,731 seismicity records</span>
-      </a>
-      <a class="data-source data-source--beg" href="https://cisr.beg.utexas.edu/fault-maps" target="_blank" rel="noopener noreferrer">
-        <strong>Bureau of Economic Geology (BEG)</strong><span class="source-count">1,958 mapped fault features</span>
-      </a>
+    <div class="data-sources-row">
+      <span><a href="https://www.rrc.texas.gov/resource-center/research/data-sets-available-for-download/" target="_blank" rel="noopener noreferrer">14M production records, 13.73M H-10 injection records, 480,151 formation records</a> from Texas RRC</span>
+      <span><a href="https://catalog.texnet.beg.utexas.edu/" target="_blank" rel="noopener noreferrer">45,731 seismicity records</a> from TexNet</span>
+      <span><a href="https://cisr.beg.utexas.edu/fault-maps" target="_blank" rel="noopener noreferrer">1,958 mapped fault features</a> from BEG</span>
     </div>
   </div>
 </section>
 <section class="intel-section" id="production-intelligence"><div class="intel-shell">
-  <div class="intel-heading"><h2>AGENTIC PRODUCTION INTELLIGENCE</h2><p>Autonomous AI-driven production forecasting and well intelligence.</p></div>
+  <div class="intel-heading"><h2>AUTONOMOUS MULTI-AGENT PRODUCTION INTELLIGENCE</h2><p>Autonomous AI-driven production forecasting and well intelligence.</p></div>
   <div class="query-panel production-query-panel">
     <div class="query-copy">
       <strong>Enter Coordinates or Well API Number</strong>
@@ -784,7 +763,7 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
   <div class="workflow-label"><span>5-AGENT WORKFLOW</span><div></div></div><div class="agent-grid" id="production-agent-grid"></div>
 </div></section>
 <section class="intel-section" id="swd-injection-intelligence"><div class="intel-shell">
-  <div class="intel-heading"><h2>AGENTIC SWD &amp; INDUCED SEISMICITY INTELLIGENCE</h2><p>Autonomous AI-driven SWD injection analysis, seismicity intelligence, and risk-aware decision support.</p></div>
+  <div class="intel-heading"><h2>AUTONOMOUS MULTI-AGENT SWD &amp; INDUCED SEISMICITY INTELLIGENCE</h2><p>Autonomous AI-driven SWD injection analysis, seismicity intelligence, and risk-aware decision support.</p></div>
   <div class="query-panel swd-query-panel">
     <div class="query-copy">
       <strong>Enter Coordinates or Well API Number</strong>
@@ -832,7 +811,7 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
         <li><i class="fa-solid fa-check"></i> Production + SWD analyses</li>
         <li><i class="fa-solid fa-check"></i> 10 Production + SWD AI agents</li>
         <li><i class="fa-solid fa-check"></i> 60-month forecasts, decline &amp; uncertainty</li>
-        <li><i class="fa-solid fa-check"></i> Faults, pressure, geology &amp; RRC screening</li>
+        <li><i class="fa-solid fa-check"></i> Faults, pressure, geology &amp; induced seismicity risk</li>
         <li><i class="fa-solid fa-check"></i> Unlimited ZIP downloads · No report archive</li>
       </ul>
     </article>
@@ -845,7 +824,7 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
         <li><i class="fa-solid fa-check"></i> Production + SWD analyses</li>
         <li><i class="fa-solid fa-check"></i> 10 Production + SWD AI agents</li>
         <li><i class="fa-solid fa-check"></i> 60-month forecasts, decline &amp; uncertainty</li>
-        <li><i class="fa-solid fa-check"></i> Faults, pressure, geology &amp; RRC screening</li>
+        <li><i class="fa-solid fa-check"></i> Faults, pressure, geology &amp; induced seismicity risk</li>
         <li><i class="fa-solid fa-check"></i> Unlimited ZIP downloads · No report archive</li>
       </ul>
     </article>
@@ -885,7 +864,7 @@ const swdAgents=[
  ['Injection Intelligence Agent','fa-droplet','Analyzes disposal and other relevant injection volumes, rates and pressure records around the selected location.','Injection Analytics'],
  ['Geology and Subsurface Intelligence Agent','fa-layer-group','Evaluates basin setting, formations, injection intervals, geometry and potential pathways to nearby faults.','Geologic & Subsurface Context'],
  ['Geomechanics and Pressure Intelligence Agent','fa-gauge-high','Evaluates injection pressure, communication indicators, geomechanical constraints and potential fault reactivation.','Pressure & Geomechanical Risk'],
- ['RRC Regulatory Compliance Agent','fa-clipboard-check','Reviews Texas RRC reporting requirements, permits and injection limits to flag potential compliance issues.','RRC Regulatory Screening']
+ ['Induced Seismicity Risk Intelligence Agent','fa-clipboard-check','Integrates seismicity, mapped faults, injection volumes and depths to quantify local and regional induced seismicity risk using a multi-parameter risk index.','Induced Seismicity Risk Assessment']
 ];
 function esc(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function renderAgents(id,agents){byId(id).innerHTML=agents.map((a,i)=>`<article class="agent-card"><div class="agent-card-top"><span class="agent-number">${String(i+1).padStart(2,'0')}</span><div class="agent-icon"><i class="fa-solid ${esc(a[1])}"></i></div></div><h3>${esc(a[0])}</h3><p>${esc(a[2])}</p><div class="agent-footer"><span>${esc(a[3])}</span><i class="fa-solid fa-arrow-right"></i></div></article>`).join('');}
