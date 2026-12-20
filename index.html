@@ -54,11 +54,9 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
 #production-intelligence{background:radial-gradient(circle at 3% 3%,#0089ff3e,transparent 36%),linear-gradient(135deg,#e1f1ff,#f4f8ff 46%,#e4e9ff)}
 #swd-injection-intelligence{background:radial-gradient(circle at 4% 6%,#ff582447,transparent 38%),linear-gradient(130deg,#fff0e9,#fff9f3 50%,#ffe8dc)}
 .intel-shell{max-width:1820px;margin:auto}
-.intel-heading{margin:0 0 17px;padding:30px clamp(24px,3vw,55px);border-radius:27px;background:linear-gradient(108deg,#071a33,#1247b3 63%,#2685ee);color:white;box-shadow:0 14px 36px #091c4124}
+.intel-heading{container-type:inline-size;margin:0 0 17px;padding:22px clamp(24px,3vw,55px);border-radius:27px;background:linear-gradient(108deg,#071a33,#1247b3 63%,#2685ee);color:white;box-shadow:0 14px 36px #091c4124}
 #swd-injection-intelligence .intel-heading{background:linear-gradient(108deg,#6c1525,#d52618 52%,#ff742b)}
-.intel-heading h2{font-size:clamp(35px,3.2vw,60px);line-height:1.13;letter-spacing:-.03em;margin:0 0 11px;font-weight:900}
-#swd-injection-intelligence .intel-heading h2{font-size:clamp(29px,2.85vw,52px)}
-.intel-heading p{margin:0;color:#f3f7ff;font-size:clamp(17px,1.2vw,21px);line-height:1.45;font-weight:600}
+.intel-heading h2,#swd-injection-intelligence .intel-heading h2{font-size:clamp(17.25px,2.645cqi,47.15px);line-height:1.2;letter-spacing:-.025em;margin:0;font-weight:900;text-align:center;white-space:nowrap}
 .query-panel{display:flex;align-items:center;gap:20px;min-height:92px;padding:16px 20px;margin:0 0 15px;border:2px solid #1e55a92e;border-radius:21px;background:white;box-shadow:0 11px 32px #0c254e21}
 #swd-injection-intelligence .query-panel{border-color:#ec572b4d}
 .query-copy{flex:0 1 34%;min-width:240px}.query-copy>span{display:block;color:#bc5915;font-size:13px;letter-spacing:.08em;font-weight:900}
@@ -138,7 +136,7 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
 @media(max-width:1450px){.agent-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.agent-card{min-height:275px}}
 @media(max-width:1300px){.hero-inner{grid-template-columns:1fr}.hero-copy{max-width:960px;margin:auto;text-align:center}.hero-agent-summary-title{justify-content:center}.hero-video-frame{max-width:1050px;margin:auto}.domain-pills{grid-template-columns:1fr}}
 @media(max-width:1100px){.query-panel{flex-direction:column;align-items:stretch}.query-copy{min-width:0;flex:auto}.query-controls{width:100%}.agent-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:720px){html{scroll-padding-top:110px}.navbar{min-height:115px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:11px 14px}.logo{width:auto;justify-content:flex-start}.logo img{width:min(450px,calc(100vw - 88px));max-width:100%;max-height:112px}.mobile-menu-btn{display:block}.nav-links{position:absolute;top:calc(100% + 7px);left:12px;right:12px;display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:12px;border-radius:19px;background:white;box-shadow:0 20px 45px #071a3338;visibility:hidden;opacity:0;pointer-events:none}.nav-links.open{visibility:visible;opacity:1;pointer-events:auto}.nav-links a{width:100%;white-space:normal;background:#f1f6ff}.hero{padding:24px 16px 29px}.hero h1{font-size:clamp(38px,10vw,54px)}.domain-pills a{min-height:85px;font-size:clamp(17px,4.25vw,20px);padding:15px 16px}.hero-video-frame{border-radius:16px}.intel-section{padding:24px 14px 35px}.intel-heading{padding:22px 18px;border-radius:19px}.intel-heading h2,#swd-injection-intelligence .intel-heading h2{font-size:clamp(28px,6.5vw,42px)}.query-controls{grid-template-columns:1fr}.primary-action,.download-btn{width:100%}.agent-grid{grid-template-columns:1fr}.agent-card{min-height:0}.pricing-section{padding:38px 14px 48px}.pricing-grid,.pricing-report-grid{grid-template-columns:1fr}.pricing-card{padding:23px 20px}}
+@media(max-width:720px){html{scroll-padding-top:110px}.navbar{min-height:115px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:11px 14px}.logo{width:auto;justify-content:flex-start}.logo img{width:min(450px,calc(100vw - 88px));max-width:100%;max-height:112px}.mobile-menu-btn{display:block}.nav-links{position:absolute;top:calc(100% + 7px);left:12px;right:12px;display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:12px;border-radius:19px;background:white;box-shadow:0 20px 45px #071a3338;visibility:hidden;opacity:0;pointer-events:none}.nav-links.open{visibility:visible;opacity:1;pointer-events:auto}.nav-links a{width:100%;white-space:normal;background:#f1f6ff}.hero{padding:24px 16px 29px}.hero h1{font-size:clamp(38px,10vw,54px)}.domain-pills a{min-height:85px;font-size:clamp(17px,4.25vw,20px);padding:15px 16px}.hero-video-frame{border-radius:16px}.intel-section{padding:24px 14px 35px}.intel-heading{padding:18px;border-radius:19px}.intel-heading h2,#swd-injection-intelligence .intel-heading h2{font-size:clamp(18px,4.1vw,26px);white-space:normal;overflow-wrap:break-word}.query-controls{grid-template-columns:1fr}.primary-action,.download-btn{width:100%}.agent-grid{grid-template-columns:1fr}.agent-card{min-height:0}.pricing-section{padding:38px 14px 48px}.pricing-grid,.pricing-report-grid{grid-template-columns:1fr}.pricing-card{padding:23px 20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 /* ================================================================
@@ -362,7 +360,7 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
   .hero h1{font-size:clamp(32px,9.5vw,40px)}
   .hero h1 .basin{font-size:clamp(21px,6.1vw,26px)}
   .intel-heading h2,#swd-injection-intelligence .intel-heading h2{
-    font-size:clamp(24px,7vw,30px);overflow-wrap:break-word}
+    font-size:clamp(18px,4.8vw,22px);overflow-wrap:break-word}
 }
 
 /* BasinAgentic legal links — added without altering site functionality */
@@ -729,7 +727,7 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
   </div>
 </section>
 <section class="intel-section" id="production-intelligence"><div class="intel-shell">
-  <div class="intel-heading"><h2>AUTONOMOUS MULTI-AGENT PRODUCTION INTELLIGENCE</h2><p>Autonomous AI-driven production forecasting and well intelligence.</p></div>
+  <div class="intel-heading"><h2>AUTONOMOUS MULTI-AGENT PRODUCTION INTELLIGENCE</h2></div>
   <div class="query-panel production-query-panel">
     <div class="query-copy">
       <strong>Enter Coordinates or Well API Number</strong>
@@ -763,7 +761,7 @@ a{text-decoration:none}button,input{font:inherit}button{cursor:pointer}
   <div class="workflow-label"><span>5-AGENT WORKFLOW</span><div></div></div><div class="agent-grid" id="production-agent-grid"></div>
 </div></section>
 <section class="intel-section" id="swd-injection-intelligence"><div class="intel-shell">
-  <div class="intel-heading"><h2>AUTONOMOUS MULTI-AGENT SWD &amp; INDUCED SEISMICITY INTELLIGENCE</h2><p>Autonomous AI-driven SWD injection analysis, seismicity intelligence, and risk-aware decision support.</p></div>
+  <div class="intel-heading"><h2>AUTONOMOUS MULTI-AGENT SWD &amp; INDUCED SEISMICITY INTELLIGENCE</h2></div>
   <div class="query-panel swd-query-panel">
     <div class="query-copy">
       <strong>Enter Coordinates or Well API Number</strong>
