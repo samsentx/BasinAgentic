@@ -1,0 +1,8 @@
+# BasinAgentic - public website crawling
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://basinagentic.com/sitemap.xml
